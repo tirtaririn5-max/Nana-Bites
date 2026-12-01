@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a2d">
+  <meta name="description" content="Pisang goreng hangat, renyah, dan penuh topping dari Nana Bites. Pesan favoritmu sekarang.">
+  <title>Nana Bites — Sekali Gigit, Susah Berhenti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" id="page-loader" aria-label="Memuat Nana Bites">
+    <img src="logo%20products/WhatsApp%20Image%202026-11-26%20at%2012.37.30.jpeg" alt="">
+    <span class="loader-line"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-page="home" aria-label="Nana Bites, beranda">
+      <img src="logo%20products/WhatsApp%20Image%202026-11-26%20at%2012.37.30.jpeg" alt="">
+      <span>Nana <b>Bites</b><small>PISANG GORENG KEKINIAN</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+      <a href="#home" data-page="home" class="nav-link active">Home</a>
+      <a href="#about" data-page="about" class="nav-link">About Us</a>
+      <a href="#menu" data-page="menu" class="nav-link">Menu</a>
+      <a href="#promo" data-page="promo" class="nav-link">Promo</a>
+      <a href="#contact" data-page="contact" class="nav-link">Contact Us</a>
+      <a href="#artikel" data-page="artikel" class="nav-link">Artikel</a>
+    </nav>
+    <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Buka keranjang">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+      <span>Keranjang</span><b class="cart-count" id="cart-count">0</b>
+    </button>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page-view active" id="page-home" data-view="home">
+      <section class="hero">
+        <div class="hero-image"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content wrap">
+          <p class="eyebrow hero-eyebrow">HANGAT DARI DAPUR KAMI</p>
+          <h1>Welcome to<br><em>Nana Bites</em></h1>
+          <p class="hero-tagline">Sekali Gigit, Susah Berhenti.</p>
+          <p class="hero-copy">Pisang pilihan, digoreng renyah, disajikan hangat dengan rasa yang selalu bikin rindu.</p>
+          <button class="button button-gold" data-go="menu" type="button">Explore Our Menu <span aria-hidden="true">↗</span></button>
+          <div class="hero-note"><span class="note-dot"></span> Freshly made, with love</div>
+        </div>
+        <div class="hero-side-note">CRUNCHY · SWEET · MADE FRESH</div>
+      </section>
+
+      <section class="quick-links wrap" aria-label="Jelajahi Nana Bites">
+        <a href="#menu" data-page="menu" class="quick-link"><span class="quick-number">01</span><span><b>Our Menu</b><small>Temukan favoritmu</small></span><span class="arrow">↗</span></a>
+        <a href="#about" data-page="about" class="quick-link"><span class="quick-number">02</span><span><b>About Us</b><small>Cerita di balik rasa</small></span><span class="arrow">↗</span></a>
+        <a href="#contact" data-page="contact" class="quick-link"><span class="quick-number">03</span><span><b>Contact Us</b><small>Kami siap menyapa</small></span><span class="arrow">↗</span></a>
+      </section>
+
+      <section class="home-story section-space">
+        <div class="wrap story-grid reveal">
+          <div class="story-image image-frame">
+            <img src="cafe%20house%20picture/WhatsApp%20Image%202026-11-26%20at%2012.41.28.jpeg" alt="Suasana hangat kedai Nana Bites" loading="lazy">
+            <div class="image-stamp"><span>EST.</span><b>2024</b><span>WITH LOVE</span></div>
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow">CERITA KAMI</p>
+            <h2>Camilan sederhana,<br><em>rasa istimewa.</em></h2>
+            <p>Nana Bites berawal dari kecintaan pada pisang goreng rumahan. Kami menjaga setiap gigitan tetap hangat, renyah, dan dibuat dari bahan pilihan—seperti camilan yang selalu ingin dibagi.</p>
+            <button class="text-link" type="button" data-go="about">Kenali Nana Bites <span>↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-featured section-space">
+        <div class="wrap">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">DARI DAPUR NANA</p><h2>Favorit yang bikin<br><em>jatuh hati.</em></h2></div>
+            <button class="text-link" type="button" data-go="menu">Lihat semua menu <span>↗</span></button>
+          </div>
+          <div class="featured-grid" id="featured-products"></div>
+        </div>
+      </section>
+
+      <section class="mini-promo">
+        <div class="wrap mini-promo-inner reveal">
+          <div><p class="eyebrow">A LITTLE TREAT FOR YOU</p><h2>Lebih banyak cerita,<br><em>lebih banyak gigitan.</em></h2></div>
+          <p>Nikmati penawaran spesial Nana Bites minggu ini.<br>Teman terbaik untuk sore yang manis.</p>
+          <button class="button button-light" type="button" data-go="promo">Lihat Promo <span>↗</span></button>
+          <span class="promo-sparkle" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="home-reviews section-space">
+        <div class="wrap review-layout reveal">
+          <div><p class="eyebrow">KATA MEREKA</p><h2>Rasa enak,<br><em>cerita hangat.</em></h2><p class="review-intro">Setiap gigitan punya cerita. Ini beberapa cerita manis dari teman-teman Nana Bites.</p><div class="slider-controls"><button type="button" id="review-prev" aria-label="Ulasan sebelumnya">←</button><button type="button" id="review-next" aria-label="Ulasan berikutnya">→</button></div></div>
+          <div class="review-window"><div class="review-track" id="review-track"></div></div>
+        </div>
+      </section>
+
+      <section class="order-banner">
+        <div class="wrap order-inner reveal"><p class="eyebrow">HARI INI LEBIH MANIS</p><h2>Jangan Sampai Kehabisan<br><em>Stok Hari Ini</em></h2><p>Pesan sekarang, kami siapkan hangat untukmu.</p><button class="button button-gold" type="button" data-go="menu">Order Now <span>↗</span></button><span class="order-decoration" aria-hidden="true">✳</span></div>
+      </section>
+    </section>
+
+    <section class="page-view" id="page-about" data-view="about">
+      <section class="page-hero page-hero-about"><div class="wrap"><p class="eyebrow">DARI DAPUR KECIL PENUH CINTA</p><h1>Cerita Nana<br><em>Bites.</em></h1><p>Rasa rumahan, dibuat dengan hati, dibagikan dengan bahagia.</p></div></section>
+      <section class="section-space"><div class="wrap story-grid reveal">
+        <div class="story-image image-frame"><img src="cafe%20house%20picture/WhatsApp%20Image%202026-11-26%20at%2012.41.28.jpeg" alt="Kedai Nana Bites yang hangat dan nyaman" loading="lazy"><div class="image-stamp"><span>EST.</span><b>2024</b><span>WITH LOVE</span></div></div>
+        <div class="story-copy"><p class="eyebrow">AWAL YANG SEDERHANA</p><h2>Berawal dari<br><em>sepotong pisang.</em></h2><p>Nana Bites lahir dari dapur kecil dan resep keluarga yang selalu menemani waktu berkumpul. Kami ingin membawa kembali rasa hangat itu—dengan pisang pilihan, adonan renyah, dan topping yang dibuat sepenuh hati.</p><p>Hari ini, setiap pesanan tetap kami siapkan fresh agar momen kecilmu terasa lebih istimewa.</p></div>
+      </div></section>
+      <section class="values-section section-space"><div class="wrap"><div class="section-heading centered reveal"><div><p class="eyebrow">YANG KAMI PERCAYA</p><h2>Baik dari awal,<br><em>manis sampai akhir.</em></h2></div></div><div class="values-grid">
+        <article class="value-card reveal"><span>01</span><div class="value-icon">✳</div><h3>Visi</h3><p>Menjadi teman camilan favorit yang menghadirkan kebahagiaan lewat rasa pisang goreng yang berkualitas.</p></article>
+        <article class="value-card reveal"><span>02</span><div class="value-icon">♡</div><h3>Misi</h3><p>Mengolah bahan pilihan secara fresh, menyajikan rasa konsisten, dan melayani setiap pelanggan dengan hangat.</p></article>
+        <article class="value-card reveal"><span>03</span><div class="value-icon">✧</div><h3>Keunggulan</h3><p>Fresh, sweet, crunchy, melted. Dibuat saat dipesan agar renyahnya terasa di setiap gigitan.</p></article>
+      </div></div></section>
+      <section class="about-quote"><div class="wrap reveal"><span>“</span><p>Hal sederhana terasa istimewa<br>saat dibuat dengan sepenuh hati.</p><small>— NANA BITES</small></div></section>
+      <section class="section-space about-cta"><div class="wrap reveal"><p class="eyebrow">SUDAH SIAP MENCOBA?</p><h2>Temukan gigitan<br><em>favoritmu.</em></h2><button class="button button-dark" type="button" data-go="menu">Jelajahi Menu <span>↗</span></button></div></section>
+    </section>
+
+    <section class="page-view" id="page-menu" data-view="menu">
+      <section class="page-hero page-hero-menu"><div class="wrap"><p class="eyebrow">HANGAT, RENYAH, PENUH RASA</p><h1>Menu untuk<br><em>setiap mood.</em></h1><p>Dari klasik yang akrab sampai topping lumer yang susah ditolak.</p></div></section>
+      <section class="menu-page section-space"><div class="wrap">
+        <div class="menu-intro"><div><p class="eyebrow">PILIHAN NANA</p><h2>Made fresh,<br><em>just for you.</em></h2></div><p>Semua menu disiapkan setelah dipesan.<br>Tambah topping favoritmu hanya Rp4.000 per topping.</p></div>
+        <div class="menu-tabs" role="tablist" aria-label="Kategori menu"><button type="button" class="menu-tab active" data-category="all" role="tab" aria-selected="true">Semua Menu</button><button type="button" class="menu-tab" data-category="classic" role="tab" aria-selected="false">Klasik</button><button type="button" class="menu-tab" data-category="topping" role="tab" aria-selected="false">Topping Lumer</button></div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </div></section>
+      <section class="order-strip"><div class="wrap order-strip-inner"><p>Sudah tahu yang kamu mau?</p><button class="text-link" type="button" id="menu-cart-link">Lihat keranjang <span>↗</span></button></div></section>
+    </section>
+
+    <section class="page-view" id="page-promo" data-view="promo">
+      <section class="page-hero page-hero-promo"><div class="wrap"><p class="eyebrow">TREAT YOURSELF, A LITTLE MORE</p><h1>Manisnya<br><em>makin hemat.</em></h1><p>Penawaran spesial untuk menemani hari-hari favoritmu.</p></div></section>
+      <section class="section-space"><div class="wrap promo-feature reveal">
+        <div class="promo-photo"><img src="products/pisang%20goreng%20cokelat%20keju%20lumer/WhatsApp%20Image%202026-11-27%20at%2021.09.49.jpeg" alt="Pisang goreng cokelat keju lumer" loading="lazy"><span class="promo-badge">SPECIAL<br>DEAL</span></div>
+        <div class="promo-details"><p class="eyebrow">NANA'S WEEKLY TREAT</p><h2>Chocolate Cheese<br><em>Happy Hour.</em></h2><p>Perpaduan pisang goreng renyah, cokelat lumer, dan keju yang selalu jadi favorit. Nikmati harga spesial selama promo berlangsung.</p><div class="promo-price"><del>Rp25.000</del><b>Rp20.000</b><span>HEMAT 20%</span></div><button class="button button-dark" type="button" id="promo-buy">Beli Sekarang <span>↗</span></button><small>*Promo berlaku selama persediaan tersedia.</small></div>
+      </div></section>
+      <section class="promo-note"><div class="wrap reveal"><p class="eyebrow">DIBUAT FRESH SETIAP HARI</p><h2>Lebih renyah,<br><em>lebih menyenangkan.</em></h2><button class="button button-gold" type="button" data-go="menu">Lihat Semua Menu <span>↗</span></button></div></section>
+    </section>
+
+    <section class="page-view" id="page-contact" data-view="contact">
+      <section class="page-hero page-hero-contact"><div class="wrap"><p class="eyebrow">KAMI SENANG MENDENGAR DARIMU</p><h1>Say hello,<br><em>anytime.</em></h1><p>Pesan camilan, tanya menu, atau sekadar menyapa—kami di sini.</p></div></section>
+      <section class="section-space"><div class="wrap contact-layout reveal"><div class="contact-copy"><p class="eyebrow">TEMUKAN KAMI</p><h2>Ngobrol yuk,<br><em>kami tunggu.</em></h2><p>Butuh bantuan untuk pesananmu? Hubungi kami lewat WhatsApp atau datang langsung ke kedai.</p><a class="button button-dark" href="https://wa.me/62895328261747" target="_blank" rel="noopener noreferrer">Chat via WhatsApp <span>↗</span></a></div>
+        <div class="contact-cards">
+          <article class="contact-card"><span class="contact-icon">⌖</span><div><h3>Alamat</h3><p>noee House's</p><a href="https://maps.app.goo.gl/XoEE3QxgDT52LN4X6" target="_blank" rel="noopener noreferrer">Buka Google Maps ↗</a></div></article>
+          <article class="contact-card"><span class="contact-icon">↗</span><div><h3>WhatsApp</h3><p>0895 3282 61747</p><a href="https://wa.me/62895328261747" target="_blank" rel="noopener noreferrer">Mulai percakapan ↗</a></div></article>
+          <article class="contact-card"><span class="contact-icon">✉</span><div><h3>Email</h3><p>leonienoee3@gmail.com</p><a href="mailto:leonienoee3@gmail.com">Kirim email ↗</a></div></article>
+          <article class="contact-card"><span class="contact-icon">◷</span><div><h3>Jam Operasional</h3><p>Senin–Jumat · 09.00–22.00<br>Sabtu–Minggu · 09.00–24.00</p></div></article>
+          <article class="contact-card"><span class="contact-icon">◎</span><div><h3>Instagram</h3><p>@leoninoee</p><a href="https://www.instagram.com/leoninoee?gwpx=MWJoN3Q1eHZhY2J6ZA==" target="_blank" rel="noopener noreferrer">Ikuti Instagram ↗</a></div></article>
+        </div>
+      </div></section>
+      <section class="contact-bottom"><div class="wrap reveal"><p class="eyebrow">DARI NANA, DENGAN CINTA</p><h2>See you soon<br><em>at Nana Bites.</em></h2><button class="button button-gold" type="button" data-go="menu">Pesan Sekarang <span>↗</span></button></div></section>
+    </section>
+
+    <section class="page-view" id="page-artikel" data-view="artikel">
+      <section class="page-hero page-hero-article"><div class="wrap"><p class="eyebrow">NOTES FROM OUR KITCHEN</p><h1>Catatan<br><em>yang manis.</em></h1><p>Cerita kecil seputar pisang, dapur, dan camilan kesayangan.</p></div></section>
+      <section class="section-space"><div class="wrap article-grid">
+        <article class="article-card article-main reveal"><div class="article-image"><img src="products/pisang%20goreng%20original/WhatsApp%20Image%202026-11-26%20at%2012.32.14.jpeg" alt="Pisang goreng original Nana Bites" loading="lazy"><span>OUR KITCHEN</span></div><div class="article-body"><p class="eyebrow">CERITA NANA · 3 MENIT BACA</p><h2>Rahasia di balik pisang goreng yang tetap renyah.</h2><p>Adonan ringan, minyak yang pas, dan satu hal penting: pisang pilihan yang matang sempurna. Kami percaya detail kecil membuat setiap gigitan terasa istimewa.</p><button class="text-link article-read" type="button" aria-expanded="false">Baca selengkapnya <span>↗</span></button><p class="article-extra" hidden>Di dapur Nana Bites, setiap pisang dipilih dengan teliti. Adonan dibuat secukupnya agar teksturnya ringan dan hasil gorengan tetap renyah di luar, lembut di dalam. Kami menggoreng setiap pesanan saat dipesan—supaya hangatnya sampai ke tanganmu.</p></div></article>
+        <article class="article-card reveal"><div class="article-image"><img src="products/pisang%20goreng%20gula%20aren/WhatsApp%20Image%202026-11-26%20at%2012.32.13.jpeg" alt="Pisang goreng gula aren" loading="lazy"><span>INGREDIENTS</span></div><div class="article-body"><p class="eyebrow">BAHAN PILIHAN</p><h2>Manis alami gula aren.</h2><p>Sentuhan karamel yang membuat menu klasik terasa akrab sekaligus istimewa.</p></div></article>
+        <article class="article-card reveal"><div class="article-image"><img src="products/pisang%20goreng%20wijen/WhatsApp%20Image%202026-11-26%20at%2012.32.14%20(1).jpeg" alt="Pisang goreng wijen" loading="lazy"><span>OUR FAVORITES</span></div><div class="article-body"><p class="eyebrow">DARI MENU KAMI</p><h2>Kriuk kecil yang bikin nagih.</h2><p>Wijen memberi aroma dan tekstur ekstra pada pisang goreng favorit keluarga.</p></div></article>
+      </div></section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="#home" data-page="home"><img src="logo%20products/WhatsApp%20Image%202026-11-26%20at%2012.37.30.jpeg" alt=""><span>Nana <b>Bites</b><small>PISANG GORENG KEKINIAN</small></span></a><p>Sekali gigit, susah berhenti.<br>Dibuat hangat, dibagikan dengan cinta.</p></div>
+      <div><p class="footer-label">JELAJAHI</p><a href="#about" data-page="about">About Us</a><a href="#menu" data-page="menu">Our Menu</a><a href="#promo" data-page="promo">Promo</a><a href="#artikel" data-page="artikel">Artikel</a></div>
+      <div><p class="footer-label">KUNJUNGI KAMI</p><p>noee House's</p><p>Senin–Jumat · 09.00–22.00<br>Sabtu–Minggu · 09.00–24.00</p><a href="#contact" data-page="contact">Info kontak ↗</a></div>
+      <div><p class="footer-label">SAY HELLO</p><a href="https://wa.me/62895328261747" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a href="mailto:leonienoee3@gmail.com">Email ↗</a><a href="https://www.instagram.com/leoninoee?gwpx=MWJoN3Q1eHZhY2J6ZA==" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="current-year"></span> Nana Bites. Made with love.</span><span>FRESH · CRUNCHY · DELICIOUS</span><button type="button" class="back-top" id="back-top">Kembali ke atas ↑</button></div>
+  </footer>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">YOUR LITTLE TREATS</p><h2>Keranjang <em>Belanja</em></h2></div><button class="cart-close" id="cart-close" type="button" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer"><div class="cart-total-row"><span>Subtotal</span><b id="cart-subtotal">Rp0</b></div><p>Harga belum termasuk ongkos kirim.</p><button class="button button-dark checkout-button" id="checkout-button" type="button">Checkout via WhatsApp <span>↗</span></button><button class="continue-shopping" id="continue-shopping" type="button">Lanjut belanja</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
