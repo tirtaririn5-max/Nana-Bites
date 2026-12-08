@@ -390,63 +390,100 @@ body.cart-open { overflow: hidden; }
   .product-grid { gap: 10px; }
   .product-grid .product-details h3 { font-size: 14px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
-  .reveal { opacity: 1; transform: none; }
-  /* Targetkan langsung ke area #faq tanpa bergantung nama class lama */
-#faq {
-  padding: 72px 24px;
+.faq-section {
+  background-color: #FBF9F5; /* Krem lembut senada tema */
+  padding: 5rem 1.5rem;
+  color: #1F3528; /* Hijau tua teks utama */
 }
-
-#faq .faq-container,
-#faq > div {
-  max-width: 1100px;
+.faq-container {
+  max-width: 820px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1.6fr;
-  gap: 48px;
-  align-items: start;
 }
-
-/* Sembunyikan panah bawaan browser pada elemen <details> di dalam #faq */
-#faq summary {
-  list-style: none;
-  cursor: pointer;
+.faq-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.faq-eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #C88A36; /* Aksen emas/karamel */
+  margin-bottom: 0.75rem;
+}
+.faq-title {
+  font-family: 'Playfair Display', Georgia, serif; /* Sesuaikan font serif judul */
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  color: #1F3528;
+}
+.faq-subtitle {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #5C6B61;
+  max-width: 540px;
+  margin: 0 auto;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.faq-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(31, 53, 40, 0.08);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 4px 20px rgba(31, 53, 40, 0.04);
+  transition: all 0.25s ease;
+}
+.faq-card:hover {
+  border-color: rgba(31, 53, 40, 0.2);
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: 1rem;
+  text-align: left;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1F3528;
+  cursor: pointer;
 }
-
-#faq summary::-webkit-details-marker {
+.faq-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #F4EFE6;
+  color: #1F3528;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+.faq-card.active .faq-icon {
+  transform: rotate(45deg);
+  background-color: #1F3528;
+  color: #FBF9F5;
+}
+.faq-answer {
   display: none;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(31, 53, 40, 0.08);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #4A5A50;
 }
-
-/* Garis pemisah antar item */
-#faq details {
-  border-bottom: 1px solid currentColor;
-  padding: 18px 0;
-}
-
-/* Ikon + / - otomatis pakai CSS */
-#faq summary::after {
-  content: "+";
-  font-size: 1.35rem;
-  font-weight: 500;
-  line-height: 1;
-  transition: transform 0.2s ease;
-}
-
-#faq details[open] summary::after {
-  content: "−";
-}
-
-/* Responsif untuk HP/tablet */
-@media (max-width: 820px) {
-  #faq > div,
-  #faq .faq-container {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-}
+.faq-card.active .faq-answer {
+  display: block; 
 }
