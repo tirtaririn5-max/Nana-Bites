@@ -106,70 +106,56 @@
       <section class="order-banner">
         <div class="wrap order-inner reveal"><p class="eyebrow">HARI INI LEBIH MANIS</p><h2>Jangan Sampai Kehabisan<br><em>Stok Hari Ini</em></h2><p>Pesan sekarang, kami siapkan hangat untukmu.</p><button class="button button-gold" type="button" data-go="menu">Order Now <span>↗</span></button><span class="order-decoration" aria-hidden="true">✳</span></div>
       </section>
-      <!-- SECTION FAQ -->
-<section class="nb-faq-section" id="faq">
-  <div class="nb-faq-container">
-    
-    <!-- Kolom Kiri: Judul & Subjudul -->
-    <div class="nb-faq-header">
-      <span class="nb-faq-eyebrow">INFORMASI & PEMESANAN</span>
-      <h2 class="nb-faq-title">Pertanyaan yang Sering Diajukan</h2>
-      <p class="nb-faq-subtitle">
+      <section class="faq-section">
+  <div class="faq-container">
+    <div class="faq-header">
+      <span class="faq-eyebrow">INFORMASI & PEMESANAN</span>
+      <h2 class="faq-title">Pertanyaan yang Sering Diajukan</h2>
+      <p class="faq-subtitle">
         Masih ada yang bikin penasaran soal menu atau pengiriman? Cek jawaban singkatnya di sini atau langsung chat tim kami.
       </p>
     </div>
 
-    <!-- Kolom Kanan: Daftar Accordion -->
-    <div class="nb-faq-list">
-      
-      <details class="nb-faq-item" open>
-        <summary class="nb-faq-question">
+    <div class="faq-list">
+      <div class="faq-card active">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">
           <span>Apakah pisang goreng dibuat dadakan saat dipesan?</span>
-          <span class="nb-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="nb-faq-answer">
-          <p>
-            Semua pesanan dibuat <em>fresh</em> langsung di dapur kami begitu pesanan masuk. Ini untuk memastikan pisang sampai di tangan kamu dalam kondisi masih hangat, renyah di luar, dan lumer di dalam.
-          </p>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Semua pesanan dibuat <em>fresh</em> langsung di dapur kami begitu pesanan masuk. Ini untuk memastikan pisang sampai di tangan kamu dalam kondisi masih hangat, renyah di luar, dan lumer di dalam.</p>
         </div>
-      </details>
+      </div>
 
-      <details class="nb-faq-item">
-        <summary class="nb-faq-question">
+      <div class="faq-card">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">
           <span>Bagaimana cara memesan dan apa saja metode pembayarannya?</span>
-          <span class="nb-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="nb-faq-answer">
-          <p>
-            Pilih varian menu dan ekstra <em>topping</em> yang kamu mau, lalu klik tombol <strong>Checkout via WhatsApp</strong>. Tim kami akan langsung mengonfirmasi total pesanan, ongkos kirim, serta pilihan pembayaran (Transfer Bank atau QRIS).
-          </p>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Pilih varian menu dan ekstra <em>topping</em> yang kamu mau, lalu klik tombol <em>Checkout via WhatsApp</em>. Tim kami akan langsung mengonfirmasi total pesanan, ongkos kirim, serta pilihan pembayaran (Transfer Bank atau QRIS).</p>
         </div>
-      </details>
+      </div>
 
-      <details class="nb-faq-item">
-        <summary class="nb-faq-question">
+      <div class="faq-card">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">
           <span>Berapa biaya untuk tambahan topping?</span>
-          <span class="nb-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="nb-faq-answer">
-          <p>
-            Kamu bisa menambahkan ekstra <em>topping</em> favorit mulai dari <strong>Rp4.000 per item</strong> (tersedia pilihan Cokelat, Keju, Tiramisu, Choco Hazelnut, Strawberry, dan Gula Aren).
-          </p>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Kamu bisa menambahkan ekstra <em>topping</em> favorit mulai dari <strong>Rp4.000 per item</strong> (tersedia pilihan Cokelat, Keju, Tiramisu, Choco Hazelnut, Strawberry, dan Gula Aren).</p>
         </div>
-      </details>
+      </div>
 
-      <details class="nb-faq-item">
-        <summary class="nb-faq-question">
+      <div class="faq-card">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">
           <span>Apakah pesanan bisa dikirim via ojek online?</span>
-          <span class="nb-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="nb-faq-answer">
-          <p>
-            Bisa banget. Pengiriman dilakukan menggunakan kurir instan (GoSend/GrabExpress) agar kualitas dan kerenyahan pisang tetap terjaga sampai alamat tujuan.
-          </p>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Bisa banget. Pengiriman dilakukan menggunakan kurir instan (GoSend/GrabExpress) agar kualitas dan kerenyahan pisang tetap terjaga sampai alamat tujuan.</p>
         </div>
-      </details>
-
+      </div>
     </div>
   </div>
 </section>
