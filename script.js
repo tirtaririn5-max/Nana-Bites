@@ -233,7 +233,7 @@ const reviews = [
   { name: "Alya Putri", location: "Pelanggan setia", text: "Pisang cokelat kejunya enak banget, masih hangat dan topping-nya generous. Bakal repeat order!" },
   { name: "Rizky Mahendra", location: "Pelanggan Nana Bites", text: "Original-nya sederhana tapi nagih. Renyah di luar, pisangnya lembut. Pas banget buat teman kopi sore." },
   { name: "Nadia Salsabila", location: "Pelanggan setia", text: "Pisangnya enak, keluarga besar bilang semuanya suka. Gula arennya wangi, dikemas rapi, dan datang masih hangat." },
-  { name: "Noe hidayah", location: "Pelangan Setia", teks: "Semua varian pisang Nana bites emang gapernah ngecewain, apalagi yang varian wijen hitam, beuyh mantap euyyy." }
+  { name: "Noe hidayah", location: "Pelangan Setia", text: "Semua varian pisang Nana bites emang gapernah ngecewain, apalagi yang varian wijen hitam, beuyh mantap euyyy." }
 ];
 
 function renderReviews() {
