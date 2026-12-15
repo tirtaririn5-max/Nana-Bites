@@ -6,14 +6,23 @@ const products = [
   { id: "wijen", name: "Pisang Goreng Wijen Hitam", description: "Wijen harum untuk kriuk yang berbeda.", price: 15000, category: "classic", badge: "BEST SELLER", image: "products/pisang%20goreng%20wijen/WhatsApp%20Image%202026-11-26%20at%2012.32.14%20(1).jpeg" },
   { id: "nugget", name: "Pisang Goreng Nugget", description: "Potongan pisang lembut berbalut renyah.", price: 16000, category: "classic", badge: "", image: "products/pisang%20goreng%20nuggets/WhatsApp%20Image%202026-11-26%20at%2012.32.14%20(2).jpeg" },
   { id: "molen", name: "Pisang Molen", description: "Pisang manis dalam balutan pastry gurih.", price: 14000, category: "classic", badge: "", image: "products/pisang%20molen/WhatsApp%20Image%202026-11-26%20at%2012.32.15.jpeg" },
-  { id: "bakar", name: "Pisang Bakar", description: "Aroma panggang dengan rasa manis alami.", price: 16000, category: "classic", badge: "", image: "products/pisang%20bakar/WhatsApp%20Image%202026-11-26%20at%2012.32.15%20(1).jpeg" },
+  { id: "bakar", name: "Pisang Bakar", description: "Aroma panggang dengan rasa manis alami.", price: 16000, category: "classic", badge: "", image: "products/pisang%20bakar/WhatsApp%20Image%202026-12-08%20at%2013.58.17.jpeg" },
   { id: "cokelat-keju", name: "Pisang Goreng Cokelat Keju Lumer", description: "Cokelat dan keju lumer di setiap gigitan.", price: 25000, category: "topping", badge: "BEST SELLER", image: "products/pisang%20goreng%20cokelat%20keju%20lumer/WhatsApp%20Image%202026-11-27%20at%2021.09.49.jpeg" },
   { id: "tiramisu-almond", name: "Pisang Nugget Tiramisu Almond", description: "Lembutnya tiramisu dengan almond renyah.", price: 27000, category: "topping", badge: "BEST SELLER", image: "products/pisang%20nugget%20tiramissu%20almond/WhatsApp%20Image%202026-11-27%20at%2021.18.37.jpeg" },
   { id: "matcha", name: "Pisang Goreng Matcha Green Tea", description: "Matcha lembut dengan rasa teh yang khas.", price: 23000, category: "topping", badge: "", image: "products/pisang%20goreng%20matcha%20green%20tea/WhatsApp%20Image%202026-11-27%20at%2021.11.48.jpeg" },
   { id: "milo", name: "Pisang Goreng Milo Dinosaurus", description: "Taburan Milo melimpah, seru sampai suapan akhir.", price: 23000, category: "topping", badge: "", image: "products/pisang%20goreng%20milo%20dinosaurus/WhatsApp%20Image%202026-11-27%20at%2021.12.04.jpeg" },
   { id: "strawberry", name: "Pisang Goreng Strawberry", description: "Manis segar strawberry dalam balutan renyah.", price: 22000, category: "topping", badge: "", image: "products/pisang%20goreng%20strawberry/WhatsApp%20Image%202026-11-27%20at%2021.15.25.jpeg" },
   { id: "nugget-keju-cokelat", name: "Pisang Nugget Keju Cokelat", description: "Duo klasik keju dan cokelat yang lumer.", price: 25000, category: "topping", badge: "", image: "products/pisang%20nugget%20keju%20coklat/WhatsApp%20Image%202026-11-27%20at%2021.20.12.jpeg" },
-  { id: "hazelnut", name: "Pisang Goreng Choco Crunchy Hazelnut", description: "Cokelat crunchy dan aroma hazelnut.", price: 27000, category: "topping", badge: "", image: "products/pisang%20goreng%20choco%20chruncy%20huzelnut/WhatsApp%20Image%202026-11-27%20at%2021.16.37.jpeg" }
+  { id: "hazelnut", name: "Pisang Goreng Choco Crunchy Hazelnut", description: "Cokelat crunchy dan aroma hazelnut.", price: 27000, category: "topping", badge: "", image: "products/pisang%20goreng%20choco%20chruncy%20huzelnut/WhatsApp%20Image%202026-11-27%20at%2021.16.37.jpeg" },
+  { id: "mix all varian", name: "Mix All Varian", description: "Paket hemat untuk mencoba semua varian secara bersamaan.", price: 58000, category: "topping", badge: "BEST SELLER", image: "products/mix%20all%20varian/WhatsApp%20Image%202026-12-14%20at%2013.29.21.jpeg" },
+  { id: "wijen-molen", name: "Pisang Wijen Hitam + Molen", description: "Paduan wijen hitam gurih dan pisang molen renyah.", price: 25000, category: "classic", badge: "MENU BARU", image: "products/pisang%20wijen%20hitam%2Bmolen/WhatsApp%20Image%202026-12-14%20at%2013.34.55.jpeg" },
+  { id: "the-og-black", name: "The OG Black", description: "Paduan double shot espresso pilihan dengan air dingin yang menghasilkan karakter kopi hitam bersih, bold, dan menyegarkan dengan sentuhan crema keemasan.", price: 18000, category: "relax", badge: "BEST SELLER", image: "drink%20product/The%20og%20Black/IMG-20261215-WA0003.jpg" },
+  { id: "golden-pine-brew", name: "Golden Pine Brew", description: "Lapisan sari nanas tropis yang manis-asam berpadu dengan espresso beraroma roasty, menghadirkan sensasi cerah dan segar di setiap tegukan.", price: 20000, category: "relax", badge: "", image: "drink%20product/Golden%20pine%20Brew/IMG-20261215-WA0005.jpg" },
+  { id: "straw-presso", name: "Straw Presso", description: "Pertemuan puree stroberi manis dengan intensitas kopi hitam dingin menghadirkan keseimbangan rasa buah yang lembut dan karakter kopi yang tegas.", price: 20000, category: "relax", badge: "BEST SELLER", image: "drink%20product/Straw%20Presso/IMG-20261215-WA0000.jpg" },
+  { id: "amber-peach", name: "Amber Peach", description: "Aroma harum dan manis alami buah persik (peach) yang juicy menyatu mulus dengan espresso dingin, memberikan profil rasa ringan dengan aftertaste elegan.", price: 20000, category: "relax", badge: "", image: "drink%20product/Amber%20peach/IMG-20261215-WA0002.jpg" },
+  { id: "wild-berry-noir", name: "Wild Berry Noir", description: "Racikan kaya rasa dari perpaduan aneka buah beri dengan pekatnya kopi hitam dingin, menawarkan sensasi asam-manis yang kompleks dan menyegarkan.", price: 22000, category: "relax", badge: "BEST SELLER", image: "drink%20product/Wild%20berry%20noir/IMG-20261215-WA0001.jpg" },
+  { id: "orange-cano", name: "Orange Cano", description: "Kesegaran sari jeruk pilihan yang zesty berpadu kontras dengan pahit-manis alami espresso, pilihan tepat untuk mengembalikan semangat di cuaca terik.", price: 20000, category: "relax", badge: "", image: "drink%20product/Orange%20Cano/IMG-20261215-WA0004.jpg" },
+  { id: "pisang-bakar-og-black", name: "Paket Pisang Bakar + The OG Black", description: "Paket promo Pisang Bakar dan The OG Black.", price: 30000, category: "promo", badge: "SPECIAL DEAL", image: "Promo%20produk/IMG-20261215-WA0006.jpg" }
 ];
 
 const toppings = [
@@ -63,16 +72,20 @@ function saveCart() {
   }
 }
 
-function productCard(product) {
-  const badge = product.badge ? `<span class="product-badge">${product.badge}</span>` : "";
-  const picker = `<fieldset class="topping-picker">
+function toppingPicker() {
+  return `<fieldset class="topping-picker">
     <legend>Pilih topping · Rp4.000/pcs</legend>
     <div class="topping-options">${toppings.map((topping) => `<label><input class="topping-option-input" type="checkbox" value="${topping.id}"><span>${topping.label}</span></label>`).join("")}</div>
   </fieldset>`;
+}
+
+function productCard(product) {
+  const badge = product.badge ? `<span class="product-badge">${product.badge}</span>` : "";
+  const picker = product.category === "relax" ? "" : toppingPicker();
   return `<article class="product-card">
     <div class="product-photo"><img src="${product.image}" alt="${product.name}" loading="lazy">${badge}</div>
     <div class="product-details">
-      <p class="product-category">${product.category === "classic" ? "Nana's Classic" : "Nana's Signature"}</p>
+      <p class="product-category">${product.category === "classic" ? "Nana's Classic" : product.category === "relax" ? "Relax" : "Nana's Signature"}</p>
       <h3>${product.name}</h3>
       <p class="product-desc">${product.description}</p>
       ${picker}
@@ -86,13 +99,20 @@ function productCard(product) {
 function renderProducts() {
   const menuGrid = document.getElementById("product-grid");
   if (menuGrid) {
-    const visibleProducts = activeCategory === "all" ? products : products.filter((product) => product.category === activeCategory);
+    const visibleProducts = activeCategory === "all" ? products.filter((product) => product.category !== "promo") : products.filter((product) => product.category === activeCategory);
     menuGrid.innerHTML = visibleProducts.map(productCard).join("");
   }
   const featuredGrid = document.getElementById("featured-products");
   if (featuredGrid) {
     featuredGrid.innerHTML = [products[6], products[1], products[7]].map(productCard).join("");
   }
+  const featuredDrinks = document.getElementById("featured-drinks");
+  if (featuredDrinks) {
+    featuredDrinks.innerHTML = products.filter((product) => product.category === "relax" && product.badge === "BEST SELLER").map(productCard).join("");
+  }
+  document.querySelectorAll("[data-promo-toppings]").forEach((container) => {
+    if (!container.childElementCount) container.innerHTML = toppingPicker();
+  });
   observeReveals();
 }
 
@@ -111,6 +131,7 @@ function addToCart(productId, selectedToppings = [], unitPrice) {
   void count.offsetWidth;
   count.classList.add("bump");
   showToast(`${product.name} ditambahkan ke keranjang.`);
+  openCart();
 }
 
 function updateQuantity(key, change) {
@@ -133,6 +154,7 @@ function renderCart() {
   }, 0);
   document.getElementById("cart-subtotal").textContent = formatPrice(subtotal);
   document.getElementById("checkout-button").disabled = cart.length === 0;
+  document.getElementById("qris-card").hidden = cart.length === 0;
 
   if (!cart.length) {
     container.innerHTML = `<div class="cart-empty"><span>♡</span><b>Keranjangmu masih kosong.</b><p>Yuk, pilih camilan yang bikin harimu lebih manis.</p></div>`;
@@ -311,8 +333,16 @@ document.addEventListener("click", (event) => {
   }
   if (event.target.closest("#promo-buy")) {
     const product = products.find((item) => item.id === "cokelat-keju");
-    addToCart(product.id, [], 20000);
-    openCart();
+    const card = event.target.closest(".promo-details");
+    const selectedToppings = [...card.querySelectorAll(".topping-option-input:checked")].map((input) => input.value);
+    addToCart(product.id, selectedToppings, 20000);
+    card.querySelectorAll(".topping-option-input").forEach((input) => { input.checked = false; });
+  }
+  if (event.target.closest("#promo-bundle-buy")) {
+    const card = event.target.closest(".promo-details");
+    const selectedToppings = [...card.querySelectorAll(".topping-option-input:checked")].map((input) => input.value);
+    addToCart("pisang-bakar-og-black", selectedToppings);
+    card.querySelectorAll(".topping-option-input").forEach((input) => { input.checked = false; });
   }
   if (event.target.closest("#menu-toggle")) {
     const nav = document.getElementById("main-nav");
@@ -328,6 +358,20 @@ document.addEventListener("click", (event) => {
     button.setAttribute("aria-expanded", String(!extra.hidden));
     button.innerHTML = extra.hidden ? "Baca selengkapnya <span>↗</span>" : "Tutup artikel <span>↗</span>";
   }
+});
+
+document.getElementById("contact-service-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const formData = new FormData(form);
+  const category = formData.get("category");
+  const detail = String(formData.get("detail") || "").trim();
+  const message = [
+    "Halo Customer Service Nana Bites, saya membutuhkan bantuan.",
+    `Kategori bantuan: ${category}`,
+    ...(detail ? [`Detail pertanyaan: ${detail}`] : [])
+  ].join("\n\n");
+  window.open(`https://wa.me/6281912351840?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
 });
 
 window.addEventListener("popstate", () => navigateTo(location.hash.slice(1) || "home", false));
