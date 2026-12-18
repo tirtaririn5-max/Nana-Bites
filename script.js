@@ -22,7 +22,8 @@ const products = [
   { id: "amber-peach", name: "Amber Peach", description: "Aroma harum dan manis alami buah persik (peach) yang juicy menyatu mulus dengan espresso dingin, memberikan profil rasa ringan dengan aftertaste elegan.", price: 20000, category: "relax", badge: "", image: "drink%20product/Amber%20peach/IMG-20261215-WA0002.jpg" },
   { id: "wild-berry-noir", name: "Wild Berry Noir", description: "Racikan kaya rasa dari perpaduan aneka buah beri dengan pekatnya kopi hitam dingin, menawarkan sensasi asam-manis yang kompleks dan menyegarkan.", price: 22000, category: "relax", badge: "BEST SELLER", image: "drink%20product/Wild%20berry%20noir/IMG-20261215-WA0001.jpg" },
   { id: "orange-cano", name: "Orange Cano", description: "Kesegaran sari jeruk pilihan yang zesty berpadu kontras dengan pahit-manis alami espresso, pilihan tepat untuk mengembalikan semangat di cuaca terik.", price: 20000, category: "relax", badge: "", image: "drink%20product/Orange%20Cano/IMG-20261215-WA0004.jpg" },
-  { id: "pisang-bakar-og-black", name: "Paket Pisang Bakar + The OG Black", description: "Paket promo Pisang Bakar dan The OG Black.", price: 30000, category: "promo", badge: "SPECIAL DEAL", image: "Promo%20produk/IMG-20261215-WA0006.jpg" }
+  { id: "pisang-bakar-og-black", name: "Paket Pisang Bakar + The OG Black", description: "Paket promo Pisang Bakar dan The OG Black.", price: 30000, category: "promo", badge: "SPECIAL DEAL", image: "Promo%20produk/IMG-20261215-WA0006.jpg" },
+  { id: "combo-og-black-orange", name: "COMBO OG BLACK ORANGE", description: "Paket promo The OG Black dan Orange Cano.", price: 35000, category: "promo", badge: "COMBO DEAL", image: "products/combo%20OG%20black%20orange.jpg" }
 ];
 
 const toppings = [
@@ -293,6 +294,7 @@ document.addEventListener("click", (event) => {
     categorySelect.value = "complaint";
     categorySelect.dispatchEvent(new Event("change", { bubbles: true }));
     productSelect.value = complaintButton.dataset.complain;
+    productSelect.dispatchEvent(new Event("change", { bubbles: true }));
     navigateTo("contact");
     window.setTimeout(() => {
       document.getElementById("contact-service-form").scrollIntoView({ behavior: "smooth", block: "center" });
@@ -357,6 +359,9 @@ document.addEventListener("click", (event) => {
     addToCart("pisang-bakar-og-black", selectedToppings);
     card.querySelectorAll(".topping-option-input").forEach((input) => { input.checked = false; });
   }
+  if (event.target.closest("#promo-og-orange-buy")) {
+    addToCart("combo-og-black-orange");
+  }
   if (event.target.closest("#menu-toggle")) {
     const nav = document.getElementById("main-nav");
     const isOpen = nav.classList.toggle("open");
@@ -380,9 +385,15 @@ document.getElementById("contact-service-form").addEventListener("submit", (even
   const isComplaint = formData.get("category") === "complaint";
   const selectedProduct = products.find((product) => product.id === formData.get("product"));
   const category = isComplaint ? "Komplain produk" : formData.get("category");
+  const customerName = String(formData.get("customerName") || "").trim();
+  const customerPhone = String(formData.get("customerPhone") || "").trim();
+  const customerAddress = String(formData.get("customerAddress") || "").trim();
   const detail = String(formData.get("detail") || "").trim();
   const message = [
     "Halo Customer Service Nana Bites, saya membutuhkan bantuan.",
+    `Nama: ${customerName}`,
+    `Nomor WhatsApp: ${customerPhone}`,
+    `Alamat: ${customerAddress}`,
     `Kategori bantuan: ${category}`,
     ...(isComplaint && selectedProduct ? [`Produk yang dikomplain: ${selectedProduct.name}`] : []),
     ...(detail ? [`Detail pertanyaan: ${detail}`] : [])
@@ -394,6 +405,9 @@ const contactCategory = document.getElementById("contact-help-category");
 const contactProductField = document.getElementById("contact-product-field");
 const contactProduct = document.getElementById("contact-product");
 const contactProductLabel = document.getElementById("contact-product-label");
+const contactProductPreview = document.getElementById("contact-product-preview");
+const contactProductImage = document.getElementById("contact-product-image");
+const contactProductCaption = document.getElementById("contact-product-caption");
 const contactDetail = document.getElementById("contact-help-detail");
 const contactDetailLabel = document.getElementById("contact-help-detail-label");
 contactProduct.insertAdjacentHTML("beforeend", products.map((product) =>
@@ -413,6 +427,14 @@ contactCategory.addEventListener("change", () => {
   contactDetail.placeholder = isComplaint
     ? "Ceritakan masalah yang kamu alami pada produk ini..."
     : "Ceritakan detail pertanyaanmu jika diperlukan...";
+});
+contactProduct.addEventListener("change", () => {
+  const selectedProduct = products.find((product) => product.id === contactProduct.value);
+  contactProductPreview.hidden = !selectedProduct;
+  if (!selectedProduct) return;
+  contactProductImage.src = selectedProduct.image;
+  contactProductImage.alt = `Foto ${selectedProduct.name}`;
+  contactProductCaption.textContent = selectedProduct.name;
 });
 
 window.addEventListener("popstate", () => navigateTo(location.hash.slice(1) || "home", false));
